@@ -91,14 +91,7 @@ export default function AlgorithmSheet() {
         </section>
 
         <section className="document-section">
-          <h2>04 / Additional Notes</h2>
-          <p>
-            <strong>Stability:</strong> {algorithm.stable}
-          </p>
-        </section>
-
-        <section className="document-section">
-          <h2>05 / Related Class Files</h2>
+          <h2>04 / Related Class Files</h2>
           {relatedClasses.length ? (
             <div className="related-documents">
               {relatedClasses.map((item) => (

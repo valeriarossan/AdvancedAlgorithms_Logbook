@@ -50,6 +50,52 @@ export default function Missions() {
                 <p key={index}>{paragraph}</p>
               ))}
           </div>
+          
+{mission.resources && (
+  <section className="mission-resources">
+    <h2>
+      <BookOpen size={19} />
+      Material complementario
+    </h2>
+
+    {mission.resources.video && (
+      <div className="mission-resource">
+        <h3>{mission.resources.video.title}</h3>
+
+        {mission.resources.video.type === "youtube" ? (
+          <div className="mission-video-container">
+            <iframe
+              src={mission.resources.video.url}
+              title={mission.resources.video.title}
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowFullScreen
+            />
+          </div>
+        ) : (
+          <video controls className="mission-video">
+            <source
+              src={mission.resources.video.url}
+              type="video/mp4"
+            />
+            Tu navegador no soporta la reproducción de video.
+          </video>
+        )}
+        </div>
+       )}
+
+        {mission.resources.infographic && (
+          <div className="mission-resource">
+            <h3>{mission.resources.infographic.title}</h3>
+
+            <img
+              src={mission.resources.infographic.url}
+              alt={mission.resources.infographic.title}
+              className="mission-infographic"
+            />
+          </div>
+        )}
+      </section>
+    )}
 
           {relatedAlgorithms.length > 0 && (
             <section className="mission-related">

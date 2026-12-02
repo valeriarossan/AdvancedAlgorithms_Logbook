@@ -203,4 +203,83 @@ export const classes = [
     reflection: "Es la última clase del periodo y vimos un algoritmo que resuelve una pregunta que me hago constantemente. ¿Cómo se codifican los archivos para comprimirlos y reducir su peso? Si bien es una herramienta que uso constantemente, nunca hubiera podido imaginar cómo es que un mismo archivo puede reducir su peso tanto. En fin, repasamos un poco de la historia detrás de cómo el algoritmo surgió y vimos paso a paso cómo funciona la codificación usando las repeticiones de un cáracter en un archivo y su acomodo en el árbol. Algo que me pareció importante dejar grabado es que Huffman no buscaba ser una medida de seguridad, sino que su único propósito es reducir el peso de los archivos. Esto es debido a que la llave para decodificar el archivo viene en el mismo archivo, así que cualquier persona que lo tenga, podría ver su contenido. Finalmente, tuvimos la autoevaluación #4 y no me fue bien. Pero no me preocupa porque al salir de clase pude ver con más claridad mis errores y empezaré a trabajar en el mastery lo antes posible.",
     algorithmIds: ["huffman"]
   },
+  {
+    id: "class-21",
+    code: "CF-021",
+    title: "Clase #21",
+    date: "2026-11-02",
+    dateLabel: "2 de noviembre del 2026",
+    summary: "Conociendo el problema de la mochila.",
+    reflection: "En esta clase me enfoqué mucho en prestar atención porque el profesor me había mencionado este problema en mi retroalmientación para la situación problema. Me gustó mucho el problema porque es un problema con el que muchas compañías se enfrentan día a día y nuna me imaginé que su solución fuera tan algoritmica. Visitamos todas las escuelas de pensamiento que hemos visto en clase y concluimos que: Divide y vencerás definitivamente no es, los algoritmos voraces solo funcionan si puedes dividir el producto que buscas meter en la mochila y la programación dinámica es la que encuentra la solución que buscamos. En general, me la pasé bien en clase y fue la primera en mucho tiempo en la que me volví a sentir motivada a aprender genuinamente pues la carga de trabajo disminuyo un poco y el pude revisitar todas las escuelas y explorar sus fortalezas y debilidades.",
+    algorithmIds: ["mochila"]
+  },
+  {
+    id: "class-22",
+    code: "CF-022",
+    title: "Clase #22",
+    date: "2026-11-05",
+    dateLabel: "5 de noviembre del 2026",
+    summary: "Introducción a backtracking.",
+    reflection: "El profesor empezó explicando un poco sobre el momentum #2 y me siento un poco mas tranquila pero aun así ansiosa, sé que no se me puede quitar por completo pero lo usaré para el bien. Después el profe nos hizo saber que muchos de nosotros estaríamos usando backtracking para resolver la situación problema. Y, tenía razón, porque aunque yo personalmente no lo veo, en mi gremio al menos 2 lo habían mencionado en nuestras reuniones. En fin, empezamos hablando sobre la búsqueda en profundidad (depth-first) pues iba a ser muy importante. Luego nos introdujo al problema de las 8 reinas (posteriormente N reinas) y nos explicó cómo se podía resolver con backtracking. Esencialmente vamos a probar combinaciones de manera inteligente, pues posicionamos a la primera reina, pero si después la segunda reina ya queda en jaque, entonces no seguimos con esa combinación y probamos otra. Esto es lo que hace que el backtracking sea más eficiente que la fuerza bruta, pues no explora todas las combinaciones posibles, sino que explora de manera inteligente. Finalmente terminamos con la premiación de este periodo y me gustó ver a mucha gente nueva con medallas aunque me preocupo un poco que mi gremio haya ganado una medalla pero solo un miembro se la pudo llevar.",
+    algorithmIds: ["N-Queens"]
+  }, 
+  {
+    id: "class-23",
+    code: "CF-023",
+    title: "Clase #23",
+    date: "2026-11-09",
+    dateLabel: "9 de noviembre del 2026",
+    summary: "Repaso y más ejemplos de backtracking.",
+    reflection: "Durante esta sesión, he de admitir que es lo peor que me he sentido porque estaba enferma. Pero sabía que las sesiones eran de un alto valor y faltar sería un desperdicio. Así es que, aunque me costó mucho concentrarme, logré captar las partes importantes de la clase respecto a los problemas de suma de subconjuntos y el coloreo de grafos. De nuevo siento que backtracking es un respiro en cuánto a entenderlo, pero cuando veo los códigos me espanto un poco porque me siento un poco abrumada por ellos. Además de la explicación de los nuevos problemas, el profesor le dio espacio al momentum #2 que será este jueves para explicarnos un poco más de la dinámica y poder sentirnos más tranquilos. Ya hecho el momentum #1 sé que no hay forma de evitar los nervios, pero sé que no será tan malo como mi cabeza me lo hace pensar.",
+    algorithmIds: ["subsets", "colorGraph"]
+  }, {
+    id: "class-24",
+    code: "CF-024",
+    title: "Clase #24",
+    date: "2026-11-12",
+    dateLabel: "12 de noviembre del 2026",
+    summary: "Momentum Práctico #2.",
+    reflection: "En estas 2 horas de clase presentamos el momentum práctico #2. La verdad es que me sentí un poco más tranquila que en el primero, pero aun así no me sentí del todo cómoda. Fue una competencia de programación rápida y aunque siento que lo pude haber hecho mejor, agradezco la oportunidad de practicar y aprender de mis errores. Tomé el consejo que el profesor nos dio y leí todos los retos antes de elegir por donde empezar. Eso ocasionó que me concentrara en los problemas menos retadores y alcanzara un buen desempeño. Fue una buena experiencia y podría decir que me divertí, cuando, en comparación, en el momentum #1 me sentía muy ansiosa y no muy motivada ha hacerlo.",
+    algorithmIds: []
+  },
+  {
+    id: "class-25",
+    code: "CF-025",
+    title: "Clase #25",
+    date: "2026-11-16",
+    dateLabel: "16 de noviembre del 2026",
+    summary: "Repaso de backtracking e Introducción a backtracking con optimización.",
+    reflection: "En esta clase repasamos el coloreado de grafos y los ciclos hamiltonianos. Después regresamos al problema de la mochila. Pero en esta ocasión lo exploramos usando backtracking con un valor posible para decidir cuando podar. Es decir, las podas ya no dependían exclusivamente de si el peso acumulado superaba el peso máximo de la mochila, sino que también dependía de si el valor posible era mayor al valor máximo que habíamos encontrado hasta el momento. Esto me pareció bastante interesante y me gustó mucho la explicación del profesor de cómo se podía calcular el valor posible. Además, nos explicó que este algoritmo es más eficiente que la programación dinámica para ciertos casos, pero no para todos. En general, me gustó mucho la clase y me sentí más cómoda con los temas de backtracking aunque por ratos era algo confuso al ser algo nuevo.",
+    algorithmIds: ["mochila-bnb"]
+  }, 
+  {
+    id: "class-26",
+    code: "CF-026",
+    title: "Clase #26",
+    date: "2026-11-19",
+    dateLabel: "19 de noviembre del 2026",
+    summary: "Branch and Bound aplicado al problema de la mochila.",
+    reflection: "Al principio de la clase recibimos los resultados del momentum #2. Perdí un globo porque el archivo no compiló, lo cual se me hizo raro porque yo no tuve problemas durante el momentum. Sin embargo, una retroalimentación del profesor si me hizo mucho sentido y fue que use C++ para un problema que usa factoriales. Eso si me dio problemas pues tuve que hacer muchos cambios y, aunque lo intenté, no me cambio a Python donde estos números se manejan sin problema. Después nos introdujo a branch and bound y regresamos a la mochila a repasar cómo se aplicaría esta técnica ya conociendo un poco más del contexto. Finalmente, repasamos las diferencias entre DFS, BFS y best-first.",
+    algorithmIds: ["mochila-bnb"]
+  },
+  {
+    id: "class-27",
+    code: "CF-027",
+    title: "Clase #27",
+    date: "2026-11-23",
+    dateLabel: "23 de noviembre del 2026",
+    summary: "Branch and Bound intenso",
+    reflection: "Cuando empezamos el profesor nos comentó que la autoevaluación que presentamos anteriormente había sido la más baja. La verdad ya lo sabía pues era una combinación de final de semestre y poca preparación y, por lo tanto, me alegró saber que tendríamos oportunidad de repasar y retomarla sin reporte de errores. Entonces el profesor nos hizo tomar turnos para resolver un problema de la mochila como el que venía en la autoevaluación mediante BFS, DFS y best-first en el pizarron. Esto fue la clave para que ahora sí entendiera cómo aplicarla y resolviera pequeñas dudas que durante mi presentación me hacían dudar y cometer errores. Finalmente, vimos cómo se resolvía el problema del viajero mediante branch and bound. Se me hizo un poco más extenso que en el pasado y más que el problema de la mochila, por lo que, necesitaré mucho repaso.",
+    algorithmIds: ["tsp-branch-bound"]
+  },
+  {
+    id: "class-29",
+    code: "CF-029",
+    title: "Clase #29",
+    date: "2026-11-30",
+    dateLabel: "30 de noviembre del 2026",
+    summary: "A* Star.",
+    reflection: "Nos introdujo a la búsqueda informada y sentí que fue un tema relativamente sencillo de entender. Además después de la explicación, nos dio bastantes ejemplos del día a día y sentí que era un algoritmo base para otros que hay detrás de sistemas que hacen búsquedas mucho más grandes. Después nos recordó de Dijkstra porque veríamos otro algoritmo de camino más corto: A* Star. Básicamente, A* Star es una combinación de Dijkstra y una búsqueda heurística. Esto me pareció bastante interesante porque aunque Dijkstra es un algoritmo que funciona muy bien, no siempre es el más eficiente y A* Star lo hace más eficiente al considerar la distancia restante a la meta y reducir la cantidad de nodos que se exploran. En general, me gustó mucho la clase y siento que entendí bastante bien el algoritmo y cómo aplicarlo.",
+    algorithmIds: ["kmp", "a-star"]
+  }
 ];
